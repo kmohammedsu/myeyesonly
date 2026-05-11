@@ -1,0 +1,100 @@
+{
+  "modeling_feature_schema": {
+    "target": "reject",
+    "id_columns": [
+      "source_file",
+      "source_sheet",
+      "equipment"
+    ],
+    "always_exclude": [
+      "year",
+      "shell_rot_depth_status",
+      "shell_thickness_status",
+      "date_of_treatment_inspection",
+      "comments",
+      "comment_categories",
+      "comment_categories_str",
+      "comment_category_count",
+      "reject_priority",
+      "reject_re_enforceable",
+      "pole",
+      "sap_notification",
+      "install_pole_number",
+      "shell_rot_depth_in",
+      "shell_thickness_in", 
+      "existing_reinforcement",
+      "latitude",
+      "longitude",
+      "comment_crossarm_issues",
+      "comment_decay_pocket_heart_rot",
+      "comment_general_decay_rot",
+      "comment_ground_wire_issues",
+      "comment_guy_wire_issues",
+      "comment_physical_damage",
+      "comment_pole_top_rot",
+      "comment_rotten_zero_shell_butt",
+      "comment_shell_rot",
+      "comment_shell_thickness_2_inches",
+      "comment_strength_grade_n_lean_assessment",
+      "comment_treatment_preservative",
+      "comment_woodpecker_damage",
+      "pole_not_inspected",
+      "removal_of_bo_from_pole",
+      "diameter_in",
+      "shell_rot_depth_pct_of_groundline_diameter",
+      "shell_thickness_pct_of_groundline_radius"
+    ],
+    "active_feature_set": "baseline",
+    "feature_sets": {
+      "baseline": {
+        "numeric": [
+          "pole_length_ft", 
+          "groundline_circumference_in",
+          "shell_rot_depth_in_clean",
+          "shell_thickness_in_clean",
+          "horizontal_load",
+          "fiber_strength_psi",
+          "min_circumference_top_in",
+          "groundline_distance_from_butt_ft",
+          "min_circumference_6ft_butt_in",
+          "circumference_6ft_deficit",
+          "pole_age",
+          "bending_moment_ftlb",
+          "bending_capacity_ftlb",
+          "diameter_in",
+          "effective_diameter_in",
+          "effective_circumference_in",
+          "damaged_bending_capacity_ftlb",
+          "capacity_ratio"
+        ],
+        "ordinal": [
+          "crossarm_numeric",
+          "pole_ground_numeric",
+          "pole_class"
+        ],
+        "binary": [
+          "ground_wire",
+          "guy_marker_installation",
+          "physical_damage",
+          "woodpecker_damage",
+          "shell_less_than_2_in_flag",
+          "shell_thickness_missing",
+          "shell_rot_depth_missing",
+          "insecticide",
+          "internal_flood",
+          "pole_top_numeric"
+        ],
+        "count": [
+          "comment_damage_count",
+          "comment_hardware_issue_count"
+        ],
+        "categorical": [
+          "circuit_name",
+          "species",
+          "manufacturer",
+          "original_treatment"
+        ]
+      }
+    }
+  }
+}

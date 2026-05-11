@@ -1,0 +1,386 @@
+{
+  "thresholds": {
+    "default_unmapped_warn_rate": 0.005,
+    "default_unmapped_fail_rate": 0.05,
+    "column_overrides": {
+      "species": {
+        "warn_rate": 0.001,
+        "fail_rate": 0.01
+      },
+      "manufacturer": {
+        "warn_rate": 0.001,
+        "fail_rate": 0.02
+      },
+      "pole_top_integrity": {
+        "warn_rate": 0.0,
+        "fail_rate": 0.01
+      }
+    }
+  },
+  "audit_thresholds": {
+    "preprocess_value_transform": {
+      "unmapped": {
+        "warn_rate": 0.005,
+        "fail_rate": 0.02
+      },
+      "invalid_numeric": {
+        "warn_rate": 0.001,
+        "fail_rate": 0.01
+      },
+      "out_of_range": {
+        "warn_rate": 0.001,
+        "fail_rate": 0.01
+      },
+      "unmatched_review": {
+        "warn_rate": 0.005,
+        "fail_rate": 0.02
+      },
+      "rare_grouped": {
+        "warn_rate": 0.05,
+        "fail_rate": 0.15
+      },
+      "force_grouped": {
+        "warn_rate": 0.05,
+        "fail_rate": 0.15
+      }
+    },
+    "comment_category_features": {
+      "uncategorized_comment": {
+        "warn_rate": 0.05,
+        "fail_rate": 0.15
+      }
+    },
+    "shell_thickness_clean": {
+      "shell_keyword_without_parsed_value": {
+        "warn_rate": 0.02,
+        "fail_rate": 0.08
+      },
+      "rot_keyword_without_parsed_value": {
+        "warn_rate": 0.05,
+        "fail_rate": 0.15
+      }
+    }
+  },
+  "stage_validations": {
+    "extraction": {
+      "null_rate_max": {
+        "source_file": {
+          "max": 0.0
+        },
+        "source_sheet": {
+          "max": 0.0
+        },
+        "year": {
+          "max": 0.0
+        }
+      }
+    },
+    "preprocess_clean_standardize": {
+      "null_rate_max": {
+        "source_file": {
+          "max": 0.0
+        },
+        "source_sheet": {
+          "max": 0.0
+        },
+        "year": {
+          "max": 0.0
+        },
+        "species": {
+          "max": 0.01,
+          "level": "warn"
+        },
+        "pole_top_integrity": {
+          "max": 0.01,
+          "level": "warn"
+        }
+      },
+      "allowed_values": {
+        "species": {
+          "values": [
+            "Douglas Fir",
+            "Eastern Red Cedar",
+            "Other",
+            "Red Pine",
+            "Southern Pine",
+            "Western Fir",
+            "Western Larch",
+            "Western Red Cedar"
+          ],
+          "level": "warn"
+        },
+        "pole_top_integrity": {
+          "values": [
+            "bad",
+            "excellent",
+            "good",
+            "poor"
+          ]
+        }
+      }
+    },
+    "preprocess_value_transform": {
+      "null_rate_max": {
+        "source_file": {
+          "max": 0.0
+        },
+        "source_sheet": {
+          "max": 0.0
+        },
+        "year": {
+          "max": 0.0
+        },
+        "reject": {
+          "max": 0.01,
+          "level": "warn"
+        }
+      },
+      "allowed_values": {
+        "reject": {
+          "values": [
+            "not_in_field",
+            "pass",
+            "reject"
+          ]
+        },
+        "physical_damage": {
+          "values": [
+            "no",
+            "yes"
+          ]
+        },
+        "woodpecker_damage": {
+          "values": [
+            "no",
+            "yes"
+          ]
+        },
+        "pole_ground_integrity": {
+          "values": [
+            "bad",
+            "excellent",
+            "good",
+            "poor"
+          ]
+        },
+        "manufacturer": {
+          "values": [
+            "Baxco",
+            "Bell Lumber & Pole",
+            "Cascade",
+            "J.H. Baxter",
+            "Mcfarland Cascade",
+            "Oeser Inc.",
+            "Other",
+            "Pacific Wood",
+            "Stella Jones",
+            "Unknown",
+            "Weyerhaeuser Inc.",
+            "Wyckoff"
+          ],
+          "level": "warn"
+        },
+        "original_treatment": {
+          "values": [
+            "Creosote",
+            "Other",
+            "Pcp-A",
+            "Penta",
+            "Rare"
+          ],
+          "level": "warn"
+        }
+      }
+    },
+    "comment_category_features": {
+      "null_rate_max": {
+        "comment_categories": {
+          "max": 0.0
+        },
+        "comment_category_count": {
+          "max": 0.0
+        }
+      }
+    },
+    "shell_thickness_clean": {
+      "null_rate_max": {
+        "shell_rot_depth_status": {
+          "max": 0.0
+        },
+        "shell_thickness_status": {
+          "max": 0.0
+        }
+      },
+      "allowed_values": {
+        "shell_rot_depth_status": {
+          "values": [
+            "calc_from_shellthickness",
+            "changed_w_comments",
+            "missing",
+            "not_recorded_by_insp",
+            "original"
+          ]
+        },
+        "shell_thickness_status": {
+          "values": [
+            "calc_from_shellrot",
+            "changed_w_comments",
+            "missing",
+            "not_recorded_by_insp",
+            "original"
+          ]
+        }
+      }
+    },
+    "feature_engineering": {},
+    "modeling_features": {
+      "null_rate_max": {
+        "reject": {
+          "max": 0.0
+        }
+      },
+      "allowed_values": {
+        "reject": {
+          "values": [
+            0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "final_output_contract": {
+    "min_row_count": 1,
+    "required_columns": [
+      "source_file",
+      "source_sheet",
+      "year",
+      "comments",
+      "reject",
+      "groundline_circumference_in",
+      "shell_rot_depth_in_clean",
+      "shell_thickness_in_clean",
+      "shell_rot_depth_status",
+      "shell_thickness_status",
+      "comment_categories",
+      "comment_category_count"
+    ],
+    "numeric_columns": [
+      "year",
+      "groundline_circumference_in",
+      "shell_rot_depth_in_clean",
+      "shell_thickness_in_clean",
+      "comment_category_count",
+      "longitude",
+      "latitude"
+    ],
+    "allowed_values": {
+      "shell_rot_depth_status": {
+        "values": [
+          "calc_from_shellthickness",
+          "changed_w_comments",
+          "missing",
+          "not_recorded_by_insp",
+          "original"
+        ]
+      },
+      "shell_thickness_status": {
+        "values": [
+          "calc_from_shellrot",
+          "changed_w_comments",
+          "missing",
+          "not_recorded_by_insp",
+          "original"
+        ]
+      }
+    }
+  },
+  "modeling_output_contract": {
+    "min_row_count": 1,
+    "required_columns": [
+      "source_file",
+      "source_sheet",
+      "year",
+      "reject",
+      "ground_wire",
+      "guy_marker_installation",
+      "physical_damage",
+      "woodpecker_damage",
+      "horizontal_load",
+      "fiber_strength_psi",
+      "min_circumference_top_in",
+      "groundline_distance_from_butt_ft",
+      "min_circumference_6ft_butt_in",
+      "circumference_6ft_deficit",
+      "pole_age",
+      "bending_moment_ftlb",
+      "bending_capacity_ftlb",
+      "diameter_in",
+      "effective_diameter_in",
+      "effective_circumference_in",
+      "damaged_bending_capacity_ftlb",
+      "capacity_ratio",
+      "crossarm_numeric",
+      "pole_ground_numeric",
+      "pole_top_numeric",
+      "pole_top_x_age",
+      "age_x_shell_rot_depth",
+      "age_x_shell_thickness",
+      "shell_rot_depth_pct_of_groundline_diameter",
+      "shell_thickness_pct_of_groundline_radius",
+      "shell_less_than_2_in_flag",
+      "shell_thickness_missing",
+      "shell_rot_depth_missing",
+      "comment_damage_count",
+      "comment_decay_count",
+      "comment_hardware_issue_count"
+    ],
+    "numeric_columns": [
+      "year",
+      "reject",
+      "ground_wire",
+      "guy_marker_installation",
+      "physical_damage",
+      "woodpecker_damage",
+      "horizontal_load",
+      "fiber_strength_psi",
+      "min_circumference_top_in",
+      "groundline_distance_from_butt_ft",
+      "min_circumference_6ft_butt_in",
+      "circumference_6ft_deficit",
+      "pole_age",
+      "bending_moment_ftlb",
+      "bending_capacity_ftlb",
+      "diameter_in",
+      "effective_diameter_in",
+      "effective_circumference_in",
+      "damaged_bending_capacity_ftlb",
+      "capacity_ratio",
+      "crossarm_numeric",
+      "pole_ground_numeric",
+      "pole_top_numeric",
+      "pole_top_x_age",
+      "age_x_shell_rot_depth",
+      "age_x_shell_thickness",
+      "shell_rot_depth_pct_of_groundline_diameter",
+      "shell_thickness_pct_of_groundline_radius",
+      "shell_less_than_2_in_flag",
+      "shell_thickness_missing",
+      "shell_rot_depth_missing",
+      "comment_damage_count",
+      "comment_decay_count",
+      "comment_hardware_issue_count"
+    ],
+    "allowed_values": {
+      "reject": {
+        "values": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "finalize": {
+    "safe_column_names": true
+  }
+}

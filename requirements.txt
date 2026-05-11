@@ -1,0 +1,17 @@
+# Core pipeline dependencies
+numpy==2.2.6
+pandas==2.3.2
+pyproj==3.7.2
+rapidfuzz==3.14.3
+scikit-learn==1.7.1
+shap==0.50.0
+spacy==3.8.11
+xgboost==3.2.0
+matplotlib==3.10.6
+
+# Excel readers used during extraction
+openpyxl==3.1.5
+xlrd==2.0.1
+
+# spaCy English model used by comment_category_features.py
+en-core-web-sm==3.8.0

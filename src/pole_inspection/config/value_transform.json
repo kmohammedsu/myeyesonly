@@ -1,0 +1,246 @@
+{
+  "rare_category_grouping": {
+    "manufacturer": {
+      "threshold": 100,
+      "other_label": "Other",
+      "keep_values": [
+        "Unknown"
+      ]
+    },
+    "original_treatment": {
+      "threshold": 50,
+      "other_label": "Rare",
+      "keep_values": [
+        "Other"
+      ],
+      "force_group_values": [
+        "No Treatment"
+      ]
+    }
+  },
+  "value_transform": {
+    "simple_replacements": {
+      "equipment": {
+        "0": null,
+        "unknown": null,
+        "no pole equi": null,
+        "no sap id": null,
+        "no eqp #": null,
+        "no pole eqp": null,
+        "no pole eqp #": null,
+        "verify pole in field": null,
+        "needs eqpt #": null,
+        "no fl assoc'd": null,
+        "no eqp": null,
+        "no eqpt #": null,
+        "audit_unmatched_contains": [
+          "no equipment",
+          "no eqp",
+          "no eqpt",
+          "missing equipment",
+          "missing eqp",
+          "unknown"
+        ]
+      },
+      "ground_wire": {
+        "missing/broken": "missing_broken"
+      },
+      "reject_priority": {
+        "no": "0"
+      },
+      "pole": {
+        "0": null
+      }
+    },
+    "binary_fields": {
+      "existing_reinforcement": {
+        "truthy": [
+          "1",
+          "yes"
+        ],
+        "falsy": [
+          "0",
+          "no"
+        ],
+        "output_true": true,
+        "output_false": false,
+        "preserve_unknown": false,
+        "dtype": "boolean"
+      },
+      "pole_wrap": {
+        "truthy": [
+          "yes",
+          "true"
+        ],
+        "falsy": [
+          "no",
+          "false"
+        ],
+        "output_true": true,
+        "output_false": false,
+        "preserve_unknown": true
+      },
+      "physical_damage": {
+        "truthy": [
+          "1",
+          "yes"
+        ],
+        "falsy": [
+          "0",
+          "no"
+        ],
+        "output_true": "yes",
+        "output_false": "no",
+        "preserve_unknown": true
+      },
+      "reject": {
+        "truthy": [
+          "yes",
+          "reject"
+        ],
+        "falsy": [
+          "no",
+          "pass"
+        ],
+        "special_map": {
+          "not_in_field": "not_in_field"
+        },
+        "output_true": "reject",
+        "output_false": "pass",
+        "preserve_unknown": true
+      },
+      "removal_of_bo_from_pole": {
+        "truthy": [
+          "1",
+          "yes"
+        ],
+        "falsy": [
+          "0",
+          "no"
+        ],
+        "special_map": {
+          "2": null,
+          "3": null,
+          "4": null
+        },
+        "output_true": true,
+        "output_false": false,
+        "preserve_unknown": true
+      },
+      "woodpecker_damage": {
+        "truthy": [
+          "1",
+          "yes"
+        ],
+        "falsy": [
+          "0",
+          "no"
+        ],
+        "output_true": "yes",
+        "output_false": "no",
+        "preserve_unknown": true
+      },
+      "pole_ground_integrity": {
+        "truthy": [
+          "yes",
+          "good"
+        ],
+        "falsy": [
+          "0",
+          "no",
+          "bad"
+        ],
+        "special_map": {
+          "excellent": "excellent",
+          "poor": "poor"
+        },
+        "output_true": "good",
+        "output_false": "bad",
+        "preserve_unknown": true
+      },
+      "install_pole_number": {
+        "truthy": [
+          "1",
+          "yes"
+        ],
+        "falsy": [
+          "0",
+          "no"
+        ],
+        "special_map": {
+          "0:00:00": "0"
+        },
+        "output_true": "1",
+        "output_false": "0",
+        "preserve_unknown": true
+      }
+    },
+    "numeric_fields": {
+      "construction_year_of_pole": {
+        "replacements": {
+          "0": null,
+          "99": null,
+          "185": null,
+          "1": null,
+          "197": "1970",
+          "10": null,
+          "980": "1980",
+          "53": null,
+          "2205": "2005",
+          "41": null,
+          "unknown": null,
+          "not visible": null
+        },
+        "dtype": "Int64"
+      },
+      "internal_flood": {
+        "replacements": {
+          "yes": 1,
+          "no": 0,
+          "0": 0,
+          "1": 1
+        },
+        "dtype": "Int64"
+      },
+      "insecticide": {
+        "replacements": {
+          "yes": 1,
+          "no": 0
+        },
+        "dtype": "Int64"
+      }
+    },
+    "custom_transforms": {
+      "pole_length_ft": {
+        "null_values": [
+          "unknown",
+          "0"
+        ],
+        "round_to": 5,
+        "dtype": "Int64"
+      },
+      "guy_marker_installation": {
+        "pre_replacements": {
+          "9+": "9"
+        },
+        "collapse_to": {
+          "values": [
+            "2",
+            "3",
+            "4",
+            "8",
+            "9"
+          ],
+          "value": 1
+        },
+        "final_replacements": {
+          "no": 0,
+          "yes": 1,
+          "0": 0,
+          "1": 1
+        },
+        "infer_objects": true
+      }
+    }
+  }
+}

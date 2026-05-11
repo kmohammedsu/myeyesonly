@@ -1,0 +1,166 @@
+{
+  "categorical_maps": {
+    "circuit_name": {
+      "mapping_file": "config/mappings/circuit_name.csv",
+      "preprocessor": "circuit_name",
+      "passthrough": true
+    },
+    "species": {
+      "mapping_file": "config/mappings/species.csv",
+      "preprocessor": "generic_lookup",
+      "passthrough": true
+    },
+    "pole_top_integrity": {
+      "mapping_file": "config/mappings/pole_top_integrity.csv",
+      "preprocessor": "generic_lookup",
+      "passthrough": true
+    },
+    "manufacturer": {
+      "mapping_file": "config/mappings/manufacturer.csv",
+      "preprocessor": "generic_lookup",
+      "passthrough": true,
+      "passthrough_transform": "title"
+    },
+    "original_treatment": {
+      "mapping_file": "config/mappings/original_treatment.csv",
+      "preprocessor": "generic_lookup",
+      "passthrough": true,
+      "passthrough_transform": "title"
+    }
+  },
+  "binary_fields": {
+    "physical_damage": {
+      "truthy": [
+        "1",
+        "yes",
+        "true"
+      ],
+      "falsy": [
+        "0",
+        "no",
+        "false"
+      ],
+      "output_true": "yes",
+      "output_false": "no",
+      "preserve_unknown": true
+    },
+    "pole_not_inspected": {
+      "truthy": [
+        "1",
+        "yes",
+        "true"
+      ],
+      "falsy": [
+        "0",
+        "no",
+        "x",
+        "false"
+      ],
+      "output_true": "yes",
+      "output_false": "no",
+      "preserve_unknown": true
+    },
+    "woodpecker_damage": {
+      "truthy": [
+        "1",
+        "yes",
+        "true"
+      ],
+      "falsy": [
+        "0",
+        "no",
+        "false"
+      ],
+      "output_true": "yes",
+      "output_false": "no",
+      "preserve_unknown": true
+    },
+    "reject": {
+      "truthy": [
+        "1",
+        "yes",
+        "reject",
+        "true"
+      ],
+      "falsy": [
+        "0",
+        "no",
+        "pass",
+        "false"
+      ],
+      "special_map": {
+        "0t_in_field": "not_in_field",
+        "not_in_field": "not_in_field"
+      },
+      "output_true": "yes",
+      "output_false": "no",
+      "preserve_unknown": true
+    }
+  },
+  "numeric_fields": {
+    "groundline_circumference_in": {
+      "replacements": {
+        "1978": "37",
+        "4935": "49",
+        "409": null,
+        "388": null,
+        "378": null
+      },
+      "dtype": "Int64",
+      "min_value": 0
+    },
+    "estimated_remaining_strength_groundline": {
+      "replacements": {
+        "1000": "100",
+        "999.9": "99.9",
+        "109": null,
+        "194": null,
+        "0": null
+      },
+      "dtype": "float64",
+      "min_value": 0,
+      "max_value": 100
+    }
+  },
+  "pole_class_map": {
+    "0": null,
+    "h1": "H1",
+    "h2": "H2",
+    "h3": "H3",
+    "h4": "H4",
+    "h5": "H5",
+    "h6": "H6"
+  },
+  "row_filters": {
+    "install_pole_number_exclude": [
+      "4",
+      "5"
+    ],
+    "comment_contains_exclude_before_conditionals": [
+      "not in field"
+    ],
+    "conditional_comment_excludes": [
+      {
+        "contains": "no access",
+        "unless_column": "reject",
+        "unless_value": "yes"
+      }
+    ],
+    "comment_contains_exclude": [
+      "not on field",
+      "duplicate record",
+      "not found in field",
+      "pole removed",
+      "no longer in field",
+      "meter pole",
+      "under new const",
+      "fiberglass",
+      "no power on pole",
+      "no pole in field"
+    ],
+    "comment_equals_exclude": [
+      "pole removed",
+      "no pole"
+    ]
+  }
+}

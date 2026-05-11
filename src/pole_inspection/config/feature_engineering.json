@@ -1,0 +1,28 @@
+{
+  "feature_engineering": {
+    "pole_class_to_load": {
+      "6": 1500,
+      "5": 1900,
+      "4": 2400,
+      "3": 3000,
+      "2": 3700,
+      "1": 4500,
+      "H1": 5400,
+      "H2": 6400,
+      "H3": 7500,
+      "H4": 8700,
+      "H5": 10000,
+      "H6": 11400
+    },
+    "species_to_fiber_strength": {
+      "Western Red Cedar": 6000,
+      "Douglas Fir": 8000,
+      "Southern Pine": 8000,
+      "Western Larch": 8400,
+      "Red Pine": 6600,
+      "Eastern Red Cedar": 4000,
+      "Western Fir": 6600,
+      "Other": null
+    }
+  }
+}

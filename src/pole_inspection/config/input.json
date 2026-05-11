@@ -1,0 +1,30 @@
+{
+  "input": {
+    "drop_all_na_columns": true,
+    "drop_all_na_rows": true,
+    "drop_duplicates": true,
+    "drop_columns": [
+      "crossarm integrity numerical",
+      "existing reinforcement numerical",
+      "internal flood numerical",
+      "insecticide numerical",
+      "physical damage numerical",
+      "pole ground integrity numerical",
+      "pole top integrity numerical",
+      "pole wrap numerical",
+      "woodpecker damage numerical",
+      "functional location",
+      "municipality",
+      "notification",
+      "inspection type",
+      "sign removal",
+      "ground wire installation",
+      "woodpecker damage comments"
+    ]
+  },
+  "global": {
+    "exclude_columns": [
+      "year"
+    ]
+  }
+}

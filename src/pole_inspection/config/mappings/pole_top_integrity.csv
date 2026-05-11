@@ -1,0 +1,9 @@
+raw_value,canonical_value
+1,bad
+bad,bad
+10,excellent
+excellent,excellent
+7,good
+good,good
+4,poor
+poor,poor

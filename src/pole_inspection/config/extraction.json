@@ -1,0 +1,264 @@
+{
+  "extraction": {
+    "column_aliases": {
+      "age": [
+        "age"
+      ],
+      "circuit name": [
+        "circuit name"
+      ],
+      "class": [
+        "class"
+      ],
+      "comments": [
+        "comments",
+        "comments (field limited to 70 characters)"
+      ],
+      "comments 2": [
+        "comments 2",
+        "comments 2 (field limited to 70 characters)"
+      ],
+      "construction year of pole": [
+        "construction year of pole",
+        "construction"
+      ],
+      "crossarm integrity": [
+        "crossarm integrity",
+        "cross arm integrity",
+        "crossarm int treategrity"
+      ],
+      "crossarm integrity numerical": [
+        "crossarm integrity numerical"
+      ],
+      "cutout type": [
+        "cutout type"
+      ],
+      "damage": [
+        "damage"
+      ],
+      "date of treatment / inspection": [
+        "date of treatment / inspection",
+        "date of treatment",
+        "date of inspection"
+      ],
+      "equipment #": [
+        "equipment #",
+        "eqpt #"
+      ],
+      "estimated remaining strength @ groundline (%)": [
+        "estimated remaining strength @ groundline (%)",
+        "estimated remaining strength",
+        "estimated remaining strength @ groundline",
+        "estimated remaining strength@ groundline(%)"
+      ],
+      "existing reinforcement": [
+        "existing reinforcement",
+        "existing",
+        "existing re-enforcement?"
+      ],
+      "existing reinforcement numerical": [
+        "existing reinforcement numerical"
+      ],
+      "fumigant (# of vials)": [
+        "fumigant (# of vials)",
+        "fumigant",
+        "fumigant # of vials"
+      ],
+      "functional location": [
+        "functional location"
+      ],
+      "ground integrity": [
+        "ground integrity"
+      ],
+      "ground wire": [
+        "ground wire"
+      ],
+      "ground wire installation": [
+        "ground wire installation"
+      ],
+      "groundline circumference (in)": [
+        "groundline circumference (in)",
+        "groundline",
+        "g/l circumference (in)",
+        "groundline circumference (in.)",
+        "groundline circumference(in.)"
+      ],
+      "guy marker installation": [
+        "guy marker installation"
+      ],
+      "insecticide": [
+        "insecticide",
+        "insectidie"
+      ],
+      "insecticide & fungicide": [
+        "insecticide & fungicide",
+        "insecticide and fungicide"
+      ],
+      "insecticide numerical": [
+        "insecticide numerical"
+      ],
+      "inspection type": [
+        "inspection type"
+      ],
+      "install pole number": [
+        "install pole number"
+      ],
+      "installation": [
+        "installation"
+      ],
+      "integrity": [
+        "integrity"
+      ],
+      "internal flood": [
+        "internal flood",
+        "int treaternal flood"
+      ],
+      "internal flood numerical": [
+        "internal flood numerical"
+      ],
+      "internal fungicide flood": [
+        "internal fungicide flood"
+      ],
+      "length": [
+        "length"
+      ],
+      "manufacturer": [
+        "manufacturer"
+      ],
+      "municipality": [
+        "municipality"
+      ],
+      "notification": [
+        "notification",
+        "notifications",
+        "notification #"
+      ],
+      "original treatment": [
+        "original treatment"
+      ],
+      "physical damage": [
+        "physical damage"
+      ],
+      "physical damage numerical": [
+        "physical damage numerical"
+      ],
+      "pole #": [
+        "pole #",
+        "pole # 31315"
+      ],
+      "pole class": [
+        "pole class"
+      ],
+      "pole ground integrity": [
+        "pole ground integrity",
+        "pole ground int treategrity"
+      ],
+      "pole ground integrity numerical": [
+        "pole ground integrity numerical"
+      ],
+      "pole length (ft)": [
+        "pole length (ft)",
+        "pole length",
+        "pole length (ft.)"
+      ],
+      "pole not inspected": [
+        "pole not inspected",
+        "pole 0t inspected"
+      ],
+      "pole paste & wrap": [
+        "pole paste & wrap",
+        "pole paste and wrap"
+      ],
+      "pole serial number": [
+        "pole serial number"
+      ],
+      "pole top integrity": [
+        "pole top integrity",
+        "pole top int treategrity"
+      ],
+      "pole top integrity numerical": [
+        "pole top integrity numerical"
+      ],
+      "pole wrap": [
+        "pole wrap"
+      ],
+      "pole wrap numerical": [
+        "pole wrap numerical"
+      ],
+      "re-enforcement": [
+        "re-enforcement",
+        "re-enforcement?"
+      ],
+      "reject": [
+        "reject"
+      ],
+      "reject / priority": [
+        "reject / priority",
+        "reject priority",
+        "reject/priority"
+      ],
+      "reject / re-enforceable": [
+        "reject / re-enforceable",
+        "reject /re-enforcable",
+        "reject/ re-enforceable"
+      ],
+      "removal of \"bo\" from pole": [
+        "removal of \"bo\" from pole",
+        "removal of bo from pole"
+      ],
+      "sap notification": [
+        "sap notification",
+        "f"
+      ],
+      "shell rot - depth (in)": [
+        "shell rot - depth (in)",
+        "shell rot",
+        "shell rot depth",
+        "shell rot - depth (in.)",
+        "shell rot -depth(in.)"
+      ],
+      "shell thickness (in)": [
+        "shell thickness (in)",
+        "shell thickness",
+        "shell thickness (in.)",
+        "shell thickness(in.)"
+      ],
+      "sign removal": [
+        "sign removal"
+      ],
+      "species": [
+        "species"
+      ],
+      "woodpecker damage": [
+        "woodpecker damage"
+      ],
+      "woodpecker damage comments": [
+        "woodpecker damage comments"
+      ],
+      "woodpecker damage numerical": [
+        "woodpecker damage numerical"
+      ],
+      "x": [
+        "x",
+        "xx"
+      ],
+      "x coordinates": [
+        "x coordinates"
+      ],
+      "y coordinates": [
+        "y coordinates"
+      ]
+    },
+    "fuzzy_threshold": 85,
+    "failure_rate_threshold": 0.1,
+    "excel_extensions": [
+      ".xlsx",
+      ".xls"
+    ],
+    "normalize_values": true,
+    "safe_column_names": true,
+    "exclude_value_normalization_columns": [
+      "year"
+    ]
+  }
+}
